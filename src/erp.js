@@ -3,7 +3,7 @@ import * as XLSX from 'xlsx'
 // 各公司欄位對照（依 ERP 系統匯出格式）
 // 主檔欄位 + 明細欄位
 const M_MAP = {
-  // 亞郁科技（taxId: 27284640，發票字軌 BA/BB）
+  // 亞郁科技（taxId: 27284640）
   '27284640': {
     // 主檔
     invoiceNo:34, invoiceDate:33, buyerTaxId:10,
@@ -12,7 +12,7 @@ const M_MAP = {
     // 明細
     d_partNo:2, d_qty:6, d_unitPrice:9, d_amount:10, d_custOrderNo:16,
   },
-  // 台灣科亞（taxId: 53927205，發票字軌 BD）
+  // 台灣科亞（taxId: 53927205）
   '53927205': {
     // 主檔
     invoiceNo:32, invoiceDate:31, buyerTaxId:10,
@@ -21,14 +21,23 @@ const M_MAP = {
     // 明細
     d_partNo:2, d_qty:6, d_unitPrice:9, d_amount:10, d_custOrderNo:16,
   },
-  // 兆一科技（taxId: 93497589，發票字軌 BP）
+  // 兆一科技（taxId: 93497589）
   '93497589': {
     // 主檔
-    invoiceNo:27, invoiceDate:26, buyerTaxId:10,
-    buyerName:7,  taxableAmt:28,  taxAmt:29,
-    totalAmt:35,  taxType:21,     orderNo:0, orderDate:2,
-    // 明細（客戶單號在 col 15，比亞郁/科亞少一欄）
-    d_partNo:2, d_qty:6, d_unitPrice:9, d_amount:10, d_custOrderNo:15,
+    invoiceNo:32, invoiceDate:31, buyerTaxId:10,
+    buyerName:7,  taxableAmt:33,  taxAmt:34,
+    totalAmt:41,  taxType:24,     orderNo:0, orderDate:2,
+    // 明細
+    d_partNo:2, d_qty:6, d_unitPrice:9, d_amount:10, d_custOrderNo:16,
+  },
+  // 亞宸科技（taxId: 62064984）
+  '62064984': {
+    // 主檔
+    invoiceNo:32, invoiceDate:31, buyerTaxId:10,
+    buyerName:7,  taxableAmt:33,  taxAmt:34,
+    totalAmt:41,  taxType:24,     orderNo:0, orderDate:2,
+    // 明細
+    d_partNo:2, d_qty:6, d_unitPrice:9, d_amount:10, d_custOrderNo:16,
   },
 }
 
